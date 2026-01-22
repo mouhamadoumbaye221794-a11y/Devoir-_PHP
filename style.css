@@ -1,0 +1,77 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(237, 233, 233);
+    margin: 0;
+    padding: 0; 
+}
+
+
+
+main {
+  margin-top: 80px;   
+  padding: 20px;
+}
+header {
+    position: fixed;   
+    top: 0;           
+    left: 0;           
+    width: 100%;      
+    background-color: #1e90ff;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    z-index: 1000;    
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 1em;
+}
+
+/* ======== Liste des exercices ======== */
+.liste {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+    margin-bottom: 10%;
+}
+
+ul.exo {
+   
+    padding: 0;
+}
+
+ul.exo li {
+    margin: 10px 0;
+}
+
+ul.exo li a {
+    display: block;
+    text-decoration: none;
+    background-color: #ffffff;
+    color: #1e90ff;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+
+ul.exo li a:hover {
+    background-color: #1e90ff;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+
+i{
+    color: #1e90ff;
+}
